@@ -4,8 +4,20 @@ import java.util.Scanner;
 
 public class loops {
 
-    /*
-    public static void main(String[] args) throws Exception {
+
+    public static void main(String[] args){
+        Scanner input = new Scanner(System.in);
+        System.out.println("Pick a triangle; 1 - normal, 2 - upside down, 3 - flipped");
+        int method = input.nextInt();
+        switch(method) {
+            case 1: triangle1(); break;
+            case 2: triangle2(); break;
+            case 3: triangle3(); break;
+            default: System.out.println("invalid choice");
+        }
+    }
+    
+    public static void triangle1() {
         //  *
         //  **
         //  ***
@@ -13,6 +25,7 @@ public class loops {
         //  ***** 
 
         Scanner input = new Scanner(System.in);
+        System.out.print("Enter size: ");
         int n = input.nextInt();
 
         for(int i=1; i<=n; i++)  {
@@ -23,9 +36,9 @@ public class loops {
         }
 
     }
-        */
-    /* 
-        public static void main(String[] args) throws Exception {
+        
+    
+        public static void triangle2() {
         
         //*****
         //****
@@ -34,6 +47,7 @@ public class loops {
         //*
 
         Scanner input = new Scanner(System.in);
+        System.out.print("Enter size: ");
         int n = input.nextInt();
 
         for(int i=1; i<=n; i++)  {
@@ -44,9 +58,9 @@ public class loops {
         }
 
     }
-        */
+        
 
-        public static void main(String[] args) throws Exception {
+        public static void triangle3() {
         //    *
         //   **
         //  ***
@@ -54,6 +68,7 @@ public class loops {
         //*****
 
         Scanner input = new Scanner(System.in);
+        System.out.print("Enter size: ");
         int n = input.nextInt();
 
         for(int i=1; i<=n; i++)  {
