@@ -12,7 +12,7 @@ public class if_cases {
 
         boolean isLeap = false;
 
-        if(year%4 == 0) 
+        if(year%4 == 0)
             isLeap = true;
         else if((year%4 == 0) && (leto%100 != 100))
             isLeap = true;
@@ -20,11 +20,11 @@ public class if_cases {
             isLeap = false;
 
 
-        if(isLeap) //true 
+        if(isLeap) //true
             System.out.print("it's a leap year");
         else
             System.out.print("isn't a leap year")
-        
+
 
 
     }
@@ -53,7 +53,7 @@ public class if_cases {
             case 4: result = (double)number1/number2; break; //casting: if I want to temporarily turn int into double
             default: error = true;
         }
-        
+
         if(error)
             System.out.print("error");
         else
@@ -78,7 +78,7 @@ public class if_cases {
         if(number <= 31) { //january
                     month = 1;
                     day = number;
-                } 
+                }
         else if(number <= 31+28) { //february
             month = 2;
             day = number-31;
@@ -103,12 +103,10 @@ public class if_cases {
         int b = input.nextInt();
         System.out.println("third number:");
         int c = input.nextInt();
-
+        input.close();
         int max = a;
         if (b>max) max=b;
         else if (c>max) max=c;
 
     }
-}
-
 }

@@ -15,6 +15,7 @@ public class loops {
             case 3: triangle3(); break;
             default: System.out.println("invalid choice");
         }
+        input.close();
     }
     
     public static void triangle1() {
@@ -22,7 +23,7 @@ public class loops {
         //  **
         //  ***
         //  ****
-        //  ***** 
+        //  *****
 
         Scanner input = new Scanner(System.in);
         System.out.print("Enter size: ");
@@ -34,12 +35,13 @@ public class loops {
             }
             System.out.println();
         }
+        input.close();
 
     }
-        
-    
+
+
         public static void triangle2() {
-        
+
         //*****
         //****
         //***
@@ -56,9 +58,11 @@ public class loops {
             }
             System.out.println();
         }
+        input.close();
+
 
     }
-        
+
 
         public static void triangle3() {
         //    *
@@ -80,7 +84,6 @@ public class loops {
             }
             System.out.println();
         }
-
+        input.close();
     }
 }
-
