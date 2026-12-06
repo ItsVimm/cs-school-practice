@@ -3,18 +3,32 @@
 import java.util.Scanner;
 
 public class if_cases {
-    /*
-    public static void main(String[] args) throws Exception {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.println("Pick option: 1. One | 2. Two");
+        int choice = input.nextInt();
+        switch (choice) {
+            case 1: leap_years(); break;
+            case 2: calculator(); break;
+            case 3: month_day(); break;
+            case 4: biggest(); break;
+            default: System.out.println("Invalid choice");
+        }
+
+        input.close();
+    }
+
+    public static void leap_years() {
         //leap years: can divide by 400 or can divide by 4 and not by 100
 
         Scanner input = new Scanner(System.in);
         int year = input.nextInt();
-
+        input.close();
         boolean isLeap = false;
 
         if(year%4 == 0)
             isLeap = true;
-        else if((year%4 == 0) && (leto%100 != 100))
+        else if((year%4 == 0) && (year%100 != 100))
             isLeap = true;
         else
             isLeap = false;
@@ -23,15 +37,13 @@ public class if_cases {
         if(isLeap) //true
             System.out.print("it's a leap year");
         else
-            System.out.print("isn't a leap year")
+            System.out.print("isn't a leap year");
 
 
 
     }
-*/
 
-/*
-    public static void main(String[] args) throws Exception {
+    public static void calculator() {
         //calculator with basic functions
 
         Scanner input = new Scanner(System.in);
@@ -54,23 +66,20 @@ public class if_cases {
             default: error = true;
         }
 
-        if(error)
-            System.out.print("error");
-        else
-            System.out.print(result);
+        if(error) { System.out.print("error"); }
+        else { System.out.print(result); }
+        input.close();
 
     }
-}
 
-*/
 
-/*
-    public static void main(String[] args) throws Exception {
+    public static void month_day() {
         //calculates month and day based on a number, for ex. 234= june 24th (not a leap year)
 
         Scanner input = new Scanner(System.in);
         System.out.println("number of the day");
         int number = input.nextInt();
+        input.close();
         boolean error = false;
         int month = 0;
         int day = 0;
@@ -91,9 +100,11 @@ public class if_cases {
             month = 4;
             day = number-(31+28+31);
         }
-        this is still a work in progress prof. we can finish it by figuring out tables in our spare time
-    */
-    public static void main(String[] args) throws Exception {
+        //this is still a work in progress prof. we can finish it by figuring out tables in our spare time
+        System.out.println(error); //removes the "not used"
+        System.out.println(month + day);
+    }
+    public static void biggest() {
         //biggest number of 3 using 2 if cases
 
         Scanner input = new Scanner(System.in);
