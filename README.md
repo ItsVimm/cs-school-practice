@@ -18,3 +18,7 @@ I am, in fact, planning to use this as my notepad/journal and document what I'm 
 
 07.12.2026
   00.31 || finally going to bed, I did most of all the exercises, I'm happy with the progress and should be fine on my test with the knowledge I have now and the 5h of sleep I'll hopefully get.
+  00.54 || the commit just now was just an update to the if_cases, I noticed it was the only file that didn't have the switch for picking methods yet and a bunch of smaller issues in the methods themselves (unclosed scanners, variables I forgot to translate). Good night, world. 
+
+08.12.2026
+  23.52 || had a massive headache today so I had to study till now (I have an english test tmr). Todays update is just the cs test I had yesterday. It went fine but it would have been much better if I studied methods a bit more cause I accidentally used void on a boolean and then didn't get the info back and that messed up the whole problem. I had 3 other problems (one was the bonus) and successfully did 2 of them. soo yeah it went fine ig. gn now.
