@@ -1,11 +1,13 @@
 //06.12.2026, sun
 
+//06.12.2026, sun
+
 import java.util.Scanner;
 
 public class datatypes_online {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        System.out.println("Pick option: 1. change_order | 2. four_digits | 3. six_digit");
+        System.out.println("Pick option: 1. change_order | 2. four_digits | 3. six_digit | 4. degree_calc");
         int choice = input.nextInt();
         switch (choice) {
             case 1: change_order(); break;
@@ -17,8 +19,7 @@ public class datatypes_online {
         input.close();
     }
 
-    public static void change_order() {
-        Scanner input = new Scanner(System.in);
+    public static void change_order(Scanner input) {
         System.out.println("Input number:");
         int original = input.nextInt(), flipped = 0, counter = 0;
 
@@ -35,8 +36,7 @@ public class datatypes_online {
         //so proud of this one
     }
 
-    public static void four_digits() {
-        Scanner input = new Scanner(System.in);
+    public static void four_digits(Scanner input) {
         System.out.println("Input number:");
         int original = input.nextInt();
 
@@ -54,12 +54,10 @@ public class datatypes_online {
         //4231
         System.out.println(x);
 
-        input.close();
         //this is so cool I have superpowers now
     }
 
-    public static void six_digit() {
-        Scanner input = new Scanner(System.in);
+    public static void six_digit(Scanner input) {
         System.out.println("Input first 3-digit:");
         int first = input.nextInt();
         System.out.println("Input second 3-digit:");
@@ -79,26 +77,56 @@ public class datatypes_online {
         int x = (a*100000 + d*10000 + b*1000 + e*100 + c*10 + f);
         System.out.println(x);
 
-        input.close();
     }
 
-    public static void degree_calc() {
+
+
+    static int readInt(Scanner input, String label) {
+        System.out.println(label + ": ");
+        return input.nextInt();
+    }
+        
+    public static void degree_calc(Scanner input) {
+        int degrees1 = readInt(input, "degrees1");
+        int minutes1 = readInt(input, "minutes1");
+        int seconds1 = readInt(input, "seconds1");
+
+        int degrees2 = readInt(input, "degrees2");
+        int minutes2 = readInt(input, "minutes2");
+        int seconds2 = readInt(input, "seconds2");
+
+        int degrees = 0;
+        int minutes = 0;
+
+        int seconds = seconds1 + seconds2;
+        if (seconds >= 60) {
+            seconds -= 60;
+            minutes += 1;
+        }
+
+        minutes = minutes + minutes1 + minutes2;
+        if (minutes >= 60) {
+            minutes -= 60;
+            degrees += 1;
+        }
+
+        degrees = degrees + degrees1 + degrees2;
+
+        System.out.println(degrees + "°" + minutes + "'" + seconds + "\"");
+        //this one seems complicated cause I just figured out how to use parameters and args correctly
+    }
+    /*
+    public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        System.out.println("input degrees1:");
-        int degrees1 = input.nextInt();
-        System.out.println("input minutes1:");
-        int minutes1 = input.nextInt();
-        System.out.println("input seconds1:");
-        int seconds1 = input.nextInt();
-
-        System.out.println("input degrees2:");
-        int degrees2 = input.nextInt();
-        System.out.println("input minutes2:");
-        int minutes2 = input.nextInt();
-        System.out.println("input seconds3:");
-        int seconds2 = input.nextInt();
-
-
-        int seconds = seconds1+seconds2; //unfinished, I worked during the lesson
+        // use `input` or pass `input` to helper methods
+        degree_calc(input);
+        input.close(); // only after all input reading is finished
     }
+
+    static int readInt(Scanner input, String label) {
+        System.out.println(label + ": ");
+        return input.nextInt(); // nothing runs after this line
+    }
+     */
 }
+
