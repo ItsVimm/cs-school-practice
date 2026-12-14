@@ -11,6 +11,7 @@ public class datatypes_online {
             case 1: change_order(); break;
             case 2: four_digits(); break; //yeah that's supposed to be the name, idk why
             case 3: six_digit(); break;
+            case 4: degree_calc(); break;
             default: System.out.println("Invalid choice");
         }
         input.close();
@@ -79,5 +80,25 @@ public class datatypes_online {
         System.out.println(x);
 
         input.close();
+    }
+
+    public static void degree_calc() {
+        Scanner input = new Scanner(System.in);
+        System.out.println("input degrees1:");
+        int degrees1 = input.nextInt();
+        System.out.println("input minutes1:");
+        int minutes1 = input.nextInt();
+        System.out.println("input seconds1:");
+        int seconds1 = input.nextInt();
+
+        System.out.println("input degrees2:");
+        int degrees2 = input.nextInt();
+        System.out.println("input minutes2:");
+        int minutes2 = input.nextInt();
+        System.out.println("input seconds3:");
+        int seconds2 = input.nextInt();
+
+
+        int seconds = seconds1+seconds2; //unfinished, I worked during the lesson
     }
 }
