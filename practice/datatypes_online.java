@@ -1,7 +1,6 @@
 //06.12.2026, sun
-
-//06.12.2026, sun
-
+// 14.12.2026, mon
+//
 import java.util.Scanner;
 
 public class datatypes_online {
@@ -10,10 +9,10 @@ public class datatypes_online {
         System.out.println("Pick option: 1. change_order | 2. four_digits | 3. six_digit | 4. degree_calc");
         int choice = input.nextInt();
         switch (choice) {
-            case 1: change_order(); break;
-            case 2: four_digits(); break; //yeah that's supposed to be the name, idk why
-            case 3: six_digit(); break;
-            case 4: degree_calc(); break;
+            case 1: change_order(input); break;
+            case 2: four_digits(input); break; //yeah that's supposed to be the name, idk why
+            case 3: six_digit(input); break;
+            case 4: degree_calc(input); break;
             default: System.out.println("Invalid choice");
         }
         input.close();
@@ -85,7 +84,7 @@ public class datatypes_online {
         System.out.println(label + ": ");
         return input.nextInt();
     }
-        
+
     public static void degree_calc(Scanner input) {
         int degrees1 = readInt(input, "degrees1");
         int minutes1 = readInt(input, "minutes1");
@@ -129,4 +128,3 @@ public class datatypes_online {
     }
      */
 }
-
