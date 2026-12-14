@@ -1,0 +1,37 @@
+{
+    "Console Menu Switch": {
+      "prefix": "swch",
+      "body": [
+        "Scanner input = new Scanner(System.in);",
+              "System.out.println(\"Pick option: 1. One | 2. Two\");",
+              "int choice = input.nextInt();",
+              "switch (choice) {",
+              "    case 1: ${1:firstMethod}(); break;",
+              "    case 2: ${2:secondMethod}(); break;",
+              "    default: System.out.println(\"Invalid choice\");",
+              "}",
+              "$0",
+              "input.close()"
+      ],
+      "description": "Scanner menu input with a switch statement"
+    },
+    "Static method": {
+      "prefix": "psv",
+      "body": [
+        "public static void ${1:new}() {",
+        "   $0",
+        "}"
+      ],
+      "description": "Creates a public static method"
+    },
+      "Scan Integer": {
+        "prefix": "scan",
+        "body": [
+          "Scanner input = new Scanner(System.in);",
+          "System.out.println(\"${1:Input number:}\");",
+          "int ${2:original} = input.nextInt();",
+          "$0"
+        ],
+        "description": "Read an integer using Scanner with custom prompt"
+      }
+}
